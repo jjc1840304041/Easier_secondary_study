@@ -7,8 +7,6 @@
 
 ![CI](https://github.com/jjc1840304041/111/actions/workflows/build-apk.yml/badge.svg)
 
-![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)
-
 ![Platform](https://img.shields.io/badge/Platform-Android%205.0%2B-green.svg)
 
 ![Tech](https://img.shields.io/badge/Tech-Java%2017%20%7C%20WebView-blue.svg)
@@ -17,7 +15,8 @@
 
 ## 简介
 
-本项目**不重新实现网站功能**，而是把 [math.pansgo.com](https://math.pansgo.com) 装进一个原生 Android WebView：全屏展示，不定制任何 UI。网页长什么样，App 里就是什么样；网站更新后打开即是新版，无需重新打包安装。
+本项目**不重新实现网站功能**，而是把 [math.pansgo.com](https://math.pansgo.com) 装进一个原生 Android WebView：全屏展示，不定制任何 UI。
+网页长什么样，App 里就是什么样；网站更新后打开即是新版，无需重新打包安装。
 
 网站本身提供知识图谱查漏补缺：选知识点 → 自适应答题 → 定位薄弱根因与补学顺序，并包含期末补漏计划、错题本等功能。本 App 只是访问它的客户端。
 
@@ -32,10 +31,8 @@
 
 ## 支持平台与下载
 
-- [x] Android 5.0（API 21）及以上
-- [ ] iOS / 桌面端：暂无计划
-
-请到 [Releases](https://github.com/jjc1840304041/111/releases) 下载 APK；若尚未有 Release，可到 [Actions](https://github.com/jjc1840304041/111/actions/workflows/build-apk.yml) 最新一次成功构建的 Artifacts 中下载（`zhishitu-android-apk`，保留 90 天）。
+Android 5.0及以上
+iOS / 桌面端：暂无计划
 
 反馈问题与讨论请到 [Issues](https://github.com/jjc1840304041/111/issues)，代码改进欢迎提交 PR。
 
@@ -94,8 +91,3 @@ cd 111
 - 本项目与 `pansgo.com` 无官方关联，仅用于技术学习与个人使用。
 - 网站内所有内容的版权归其著作者或站点所有；本项目不含、也不复制任何网站内容。
 - 请遵守目标站点的服务条款与授权约定，合理使用。
-- 严禁将本项目用于任何商业用途。
-
-## License
-
-[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) —— 非商业使用，请署名。
