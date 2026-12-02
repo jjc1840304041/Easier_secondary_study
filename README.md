@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35745086/README.md)
 <div align="center">
 
 # 知识图谱 Android 客户端
