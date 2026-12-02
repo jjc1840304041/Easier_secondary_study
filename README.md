@@ -31,7 +31,7 @@
 ## 支持平台与下载
 
 - [x] Android 5.0（API 21）及以上
-- [ ] iOS / 桌面端：暂无计划
+- [ ] iOS / 桌面端：请使用网页版
 
 请到 [Releases](https://github.com/jjc1840304041/easier-secondary-study/releases) 下载 APK；
 
