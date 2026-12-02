@@ -1,11 +1,9 @@
-[README.md](https://github.com/user-attachments/files/35744338/README.md)
+[README.md](https://github.com/user-attachments/files/35745086/README.md)
 <div align="center">
 
 # 知识图谱 Android 客户端
 
 **一个纯 WebView 壳，全屏加载 [math.pansgo.com](https://math.pansgo.com) —— 中小学 · 高中知识图谱。**
-
-![CI](https://github.com/jjc1840304041/111/actions/workflows/build-apk.yml/badge.svg)
 
 ![Platform](https://img.shields.io/badge/Platform-Android%205.0%2B-green.svg)
 
@@ -16,9 +14,11 @@
 ## 简介
 
 本项目**不重新实现网站功能**，而是把 [math.pansgo.com](https://math.pansgo.com) 装进一个原生 Android WebView：全屏展示，不定制任何 UI。
+
 网页长什么样，App 里就是什么样；网站更新后打开即是新版，无需重新打包安装。
 
-网站本身提供知识图谱查漏补缺：选知识点 → 自适应答题 → 定位薄弱根因与补学顺序，并包含期末补漏计划、错题本等功能。本 App 只是访问它的客户端。
+网站本身提供知识图谱查漏补缺：
+选知识点 → 自适应答题 → 定位薄弱根因与补学顺序，并包含期末补漏计划、错题本等功能。本 App 只是访问它的客户端。
 
 ## 功能
 
@@ -31,18 +31,20 @@
 
 ## 支持平台与下载
 
-Android 5.0及以上
-iOS / 桌面端：暂无计划
+- [x] Android 5.0（API 21）及以上
+- [ ] iOS / 桌面端：暂无计划
 
-反馈问题与讨论请到 [Issues](https://github.com/jjc1840304041/111/issues)，代码改进欢迎提交 PR。
+请到 [Releases](https://github.com/jjc1840304041/easier-secondary-study/releases) 下载 APK；
+
+反馈问题与讨论请到 [Issues](https://github.com/jjc1840304041/easier-secondary-study/issues)，代码改进欢迎提交 PR。
 
 ## 自行构建
 
 环境要求：JDK 17、Android SDK（`compileSdk 34`）、Android Gradle Plugin 8.5.2（由 Gradle Wrapper 自动获取）。
 
 ```bash
-git clone https://github.com/jjc1840304041/111.git
-cd 111
+git clone https://github.com/jjc1840304041/easier-secondary-study.git
+cd easier-secondary-study
 ./gradlew assembleDebug
 # 产物：app/build/outputs/apk/debug/app-debug.apk
 ```
