@@ -93,4 +93,4 @@ cd easier-secondary-study
 
 ## 授权
 - 本项目采用MIT许可
-- 源项目网址https://github.com/xiaoyang111222/cn-math-taxonomy，商业使用授权X 私信 @hassanyehiaa 或邮箱 499749204@qq.com
+- 源项目网址https://github.com/xiaoyang111222/cn-math-taxonomy  商业使用授权X私信@hassanyehiaa 或邮箱 499749204@qq.com
