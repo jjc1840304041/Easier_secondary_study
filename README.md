@@ -1,8 +1,8 @@
 <div align="center">
 
-# 知识图谱 Android 客户端
+# 知识图谱 Android 第三方客户端
 
-**一个纯 WebView 壳，全屏加载 [math.pansgo.com](https://math.pansgo.com) —— 中小学 · 高中知识图谱。**
+**一个 WebView 壳，全屏加载 [math.pansgo.com](https://math.pansgo.com) —— 中小学 · 高中知识图谱。**
 
 ![Platform](https://img.shields.io/badge/Platform-Android%205.0%2B-green.svg)
 
@@ -12,17 +12,16 @@
 
 ## 简介
 
-本项目**不重新实现网站功能**，而是把 [math.pansgo.com](https://math.pansgo.com) 装进一个原生 Android WebView：全屏展示，不定制任何 UI。
+本项目**不重新实现网站功能**，仅把[math.pansgo.com](https://math.pansgo.com) 装进 Android WebView：展示。
 
-网页长什么样，App 里就是什么样；网站更新后打开即是新版，无需重新打包安装。
 
 网站本身提供知识图谱查漏补缺：
-选知识点 → 自适应答题 → 定位薄弱根因与补学顺序，并包含期末补漏计划、错题本等功能。本 App 只是访问它的客户端。
+选知识点 → 自适应答题 → 定位薄弱根因与补学顺序，并包含期末补漏计划、错题本等功能。本 App 只是访问它的第三方客户端。
 
 ## 功能
 
 - [x] 全屏加载官网，启用 JavaScript 与 localStorage
-- [x] `pansgo.com` 域内链接在壳内打开，其他外链转系统浏览器
+- [x] `pansgo.com` 域内链接可打开，其他外链转系统浏览器
 - [x] 返回键优先回退网页历史
 - [x] 屏幕旋转 / 深色模式切换时保留网页状态
 - [x] 尊重网页 viewport，UA 附加 `CnMathTaxonomyAndroid/1.0` 标识
@@ -67,7 +66,7 @@ cd easier-secondary-study
 
 ## 安装
 
-下载 APK 后在安卓手机上安装（需允许“安装未知来源应用”）。debug 版使用默认调试签名，仅供个人使用；如需正式分发，请自行配置正式签名。
+下载 APK 后在安卓手机上安装（需允许“安装未知来源应用”）。
 
 ## 项目结构
 
