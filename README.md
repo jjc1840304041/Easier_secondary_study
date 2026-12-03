@@ -1,8 +1,8 @@
 <div align="center">
 
-# 知识图谱 Android 第三方客户端
+# 初等教育一条龙--知识图谱Android第三方客户端
 
-**一个 WebView 壳，全屏加载 [math.pansgo.com](https://math.pansgo.com) —— 中小学 · 高中知识图谱。**
+  原网址[math.pansgo.com](https://math.pansgo.com)中小学·高中知识图谱的安卓移动版
 
 ![Platform](https://img.shields.io/badge/Platform-Android%205.0%2B-green.svg)
 
@@ -12,8 +12,7 @@
 
 ## 简介
 
-本项目**不重新实现网站功能**，仅把[math.pansgo.com](https://math.pansgo.com) 装进 Android WebView：展示。
-
+本项目仅把[math.pansgo.com](https://math.pansgo.com) 装进 Android WebView：展示
 
 网站本身提供知识图谱查漏补缺：
 选知识点 → 自适应答题 → 定位薄弱根因与补学顺序，并包含期末补漏计划、错题本等功能。本 App 只是访问它的第三方客户端。
