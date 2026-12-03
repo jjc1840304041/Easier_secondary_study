@@ -25,3 +25,11 @@
     </application>
 
 </manifest>
+
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#000000</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#2E7D32</item>
+    </style>
+</resources>
