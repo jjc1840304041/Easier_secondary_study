@@ -21,8 +21,45 @@ jobs:
           java-version: '17'
           distribution: 'temurin'
 
-      # ubuntu-latest 已预装 Android SDK，无需 setup-android
-      # 显式指定 SDK 路径并接受许可
+      - name: Setup fixed debug keystore
+        run: |
+          mkdir -p ~/.android
+          cat > /tmp/debug.keystore.b64 << 'KEYSTORE_EOF'
+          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
+          KEYSTORE_EOF
+          base64 -d /tmp/debug.keystore.b64 > ~/.android/debug.keystore
+          echo "Keystore installed, SHA256:"
+          sha256sum ~/.android/debug.keystore
+
       - name: Configure Android SDK
         run: |
           echo "ANDROID_HOME=$ANDROID_HOME" >> $GITHUB_ENV
