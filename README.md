@@ -12,7 +12,7 @@
 
 ## 简介
 
-本项目仅把[math.pansgo.com](https://math.pansgo.com) 装进 Android WebView：展示
+本项目仅把[math.pansgo.com](https://math.pansgo.com) 装进 Android WebView展示
 
 网站本身提供知识图谱查漏补缺：
 选知识点 → 自适应答题 → 定位薄弱根因与补学顺序，并包含期末补漏计划、错题本等功能。本 App 只是访问它的第三方客户端。
@@ -29,9 +29,9 @@
 ## 支持平台与下载
 
 - [x] Android 5.0（API 21）及以上
-- [ ] iOS / 桌面端：请使用网页版
+iOS / 桌面端推荐使用原网页
 
-请到 [Releases](https://github.com/jjc1840304041/easier-secondary-study/releases) 下载 APK；
+下载 APK [Releases](https://github.com/jjc1840304041/easier-secondary-study/releases) 
 
 反馈问题与讨论请到 [Issues](https://github.com/jjc1840304041/easier-secondary-study/issues)，代码改进欢迎提交 PR。
 
@@ -65,7 +65,8 @@ cd easier-secondary-study
 
 ## 安装
 
-下载 APK 后在安卓手机上安装（需允许“安装未知来源应用”）。
+下载 APK 后在安卓手机上安装
+（需允许“安装未知来源应用”）。
 
 ## 项目结构
 
@@ -81,9 +82,8 @@ cd easier-secondary-study
 ## 常见问题
 
 - **App 里包含题库或知识图谱数据吗？** 不包含。所有内容都来自网站，App 本身只是一个浏览器壳
-- **需要联网吗？** 需要。首次打开和后续使用都需要访问 `math.pansgo.com`
+- **需要联网吗？** 需要，首次打开和后续使用都需要访问 `math.pansgo.com`
 - **网页打不开或显示异常？** 取决于站点可用性与网络环境，App 不缓存内容，也不会改动页面
-- **为什么不做原生界面？** 设计目标就是零维护成本地跟随网站更新，避免重复开发 UI 与数据同步
 
 ## 声明
 
